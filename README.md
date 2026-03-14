@@ -70,30 +70,36 @@ Track your daily spending, see summaries by category, and generate a clean 2x2 v
 #### 1. Add Expense — Option 1
 > Enter category, description, and amount to log a new expense.
 
-
+![Add Expense](images/1.png)
 
 ---
 
 #### 2. View All Expenses — Option 2
 > Displays all recorded expenses in a formatted table with ID, date, category, description, and amount.
 
+![View Expenses](images/2.png)
 
 ---
 
 #### 3. Summary by Category — Option 4
 > Shows total spending per category and each category's share of total spend.
 
+![Summary](images/4.png)
 
 ---
 
 #### 4. Visualization Dashboard — Option 5
 > Generates a 2x2 matplotlib chart dashboard saved as `expense_report.png`.
 
+![Dashboard (part 1)](images/5.png)
+
+![Dashboard (part 2)](images/5_image.png)
 
 ---
 
 #### 5. Delete Expense — Option 3
 > Enter an expense ID to permanently remove it from the database.
 
+![Delete Expense](images/3.png)
 
 ---
