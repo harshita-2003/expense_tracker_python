@@ -1,0 +1,6 @@
+venv/
+expenses.db
+__pycache__/
+*.pyc
+expense_report.png
+
